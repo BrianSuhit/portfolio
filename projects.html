@@ -5,10 +5,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Proyectos | Brian Suhit</title>
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <meta name="description" content="Proyectos de Brian Suhit en Python, IA aplicada, Gemini API y RAG: serie EcoTandil (Tandil 2050) y TUDAI Chatbot.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/catppuccin-frappe.css">
 </head>
 
 <body>
@@ -20,7 +23,7 @@
         <nav id="main-nav">
             <ul>
                 <li><a href="index.html">Inicio</a></li>
-                <li><a href="projects.html">Proyectos</a></li>
+                <li><a href="projects.html" class="active">Proyectos</a></li>
                 <li><a href="contact.html">Contacto</a></li>
             </ul>
         </nav>
@@ -29,66 +32,76 @@
         <section>
             <h1>Proyectos</h1>
             <p>Serie EcoTandil desarrollada para la iniciativa Tandil 2050.</p>
-            <article>
-                <h2>EcoTandil - Waste Classifier</h2>
-                <p>Clasificación multimodal de residuos (texto e imagen) con salidas estructuradas y mapa interactivo (Folium) para ubicar el Punto Limpio más cercano en Tandil.</p>
-                <div class="project-tags">
-                    <span>Python</span>
-                    <span>Gemini API</span>
-                    <span>Streamlit</span>
-                    <span>Folium</span>
-                </div>
-                <a href="https://github.com/BrianSuhit/EcoTandil-Waste-Classifier" target="_blank"
-                    rel="noopener noreferrer">Repositorio</a>
-                <a href="https://ecotandil-waste-classifier.streamlit.app/" target="_blank"
-                    rel="noopener noreferrer">Demo</a>
-            </article>
-            <article>
-                <h2>EcoTandil - Auditor</h2>
-                <p>Auditoría y validación rápida de proyectos frente al Plan de Desarrollo Territorial (PDT) de Tandil mediante RAG y salidas estructuradas.</p>
-                <div class="project-tags">
-                    <span>Python</span>
-                    <span>Gemini API</span>
-                    <span>RAG</span>
-                    <span>Streamlit</span>
-                </div>
-                <a href="https://github.com/BrianSuhit/EcoTandil-Auditor" target="_blank"
-                    rel="noopener noreferrer">Repositorio</a>
-                <a href="https://ecotandil-auditor.streamlit.app/" target="_blank"
-                    rel="noopener noreferrer">Demo</a>
-            </article>
-            <article>
-                <h2>EcoTandil - ecoTips</h2>
-                <p>Generador pedagógico de pautas de reciclaje para estudiantes de nivel primario y secundario, basado en el catálogo y la red de Puntos Limpios de Tandil.
-                </p>
-                <div class="project-tags">
-                    <span>Python</span>
-                    <span>Gemini API</span>
-                    <span>Streamlit</span>
-                </div>
-                <a href="https://github.com/BrianSuhit/EcoTandil-ecoTips" target="_blank"
-                    rel="noopener noreferrer">Repositorio</a>
-                <a href="https://ecotandil-ecotips.streamlit.app/" target="_blank"
-                    rel="noopener noreferrer">Demo</a>
-            </article>
-            <article>
-                <h2>TUDAI Chatbot</h2>
-                <p>Primer proyecto piloto orientado a AI Engineering: un asistente para ingresantes a la TUDAI de la
-                    UNICEN.</p>
-                <div class="project-tags">
-                    <span>Python</span>
-                    <span>Streamlit</span>
-                    <span>RAG</span>
-                </div>
-                <a href="https://github.com/BrianSuhit/tudai-chatbot" target="_blank"
-                    rel="noopener noreferrer">Repositorio</a>
-                <a href="https://tudai-chatbot.streamlit.app/" target="_blank" rel="noopener noreferrer">Demo</a>
-            </article>
+            <div class="projects-grid">
+                <article>
+                    <h2>EcoTandil - Waste Classifier</h2>
+                    <p>Clasificación multimodal de residuos (texto e imagen) con salidas estructuradas y mapa interactivo (Folium) para ubicar el Punto Limpio más cercano en Tandil.</p>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Gemini API</span>
+                        <span>Streamlit</span>
+                        <span>Folium</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/BrianSuhit/EcoTandil-Waste-Classifier" target="_blank"
+                            rel="noopener noreferrer">Repositorio</a>
+                        <a href="https://ecotandil-waste-classifier.streamlit.app/" target="_blank"
+                            rel="noopener noreferrer">Demo</a>
+                    </div>
+                </article>
+                <article>
+                    <h2>EcoTandil - Auditor</h2>
+                    <p>Auditoría y validación rápida de proyectos frente al Plan de Desarrollo Territorial (PDT) de Tandil mediante RAG y salidas estructuradas.</p>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Gemini API</span>
+                        <span>RAG</span>
+                        <span>Streamlit</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/BrianSuhit/EcoTandil-Auditor" target="_blank"
+                            rel="noopener noreferrer">Repositorio</a>
+                        <a href="https://ecotandil-auditor.streamlit.app/" target="_blank"
+                            rel="noopener noreferrer">Demo</a>
+                    </div>
+                </article>
+                <article>
+                    <h2>EcoTandil - ecoTips</h2>
+                    <p>Generador pedagógico de pautas de reciclaje para estudiantes de nivel primario y secundario, basado en el catálogo y la red de Puntos Limpios de Tandil.
+                    </p>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Gemini API</span>
+                        <span>Streamlit</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/BrianSuhit/EcoTandil-ecoTips" target="_blank"
+                            rel="noopener noreferrer">Repositorio</a>
+                        <a href="https://ecotandil-ecotips.streamlit.app/" target="_blank"
+                            rel="noopener noreferrer">Demo</a>
+                    </div>
+                </article>
+                <article>
+                    <h2>TUDAI Chatbot</h2>
+                    <p>Primer proyecto piloto orientado a AI Engineering: un asistente para ingresantes a la TUDAI de la
+                        UNICEN.</p>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Streamlit</span>
+                        <span>RAG</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/BrianSuhit/tudai-chatbot" target="_blank"
+                            rel="noopener noreferrer">Repositorio</a>
+                        <a href="https://tudai-chatbot.streamlit.app/" target="_blank" rel="noopener noreferrer">Demo</a>
+                    </div>
+                </article>
+            </div>
         </section>
     </main>
     <footer>
-        <p>● AVAILABLE FOR CONTRACTS</p>
-        <p>@ 2026 brian suhit</p>
+        <p><span class="status-dot"></span>DISPONIBLE PARA NUEVOS PROYECTOS</p>
+        <p>© 2026 brian suhit</p>
     </footer>
     <script src="js/main.js" defer></script>
 </body>
