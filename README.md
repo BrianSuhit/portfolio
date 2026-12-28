@@ -1,10 +1,10 @@
-# 🧑‍💻 Brian Suhit - Portfolio
+# Brian Suhit - Portfolio
 
 >  **Portfolio personal desarrollado con HTML, CSS y JavaScript, inspirado en Catppuccin Frappe y creado con la primera skill visual que diseñé: Catppuccin Frappe Style.**
 
 ## Demostración
 
-### Probar la aplicación
+### Probar el portfolio
 > 👉 **Demo interactiva:** [https://briansuhit.github.io/portfolio/index.html]
 
 ### Vista Previa
