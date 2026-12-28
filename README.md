@@ -5,7 +5,7 @@
 ## Demostración
 
 ### Probar el portfolio
-> 👉 **Demo interactiva:** [https://briansuhit.github.io/portfolio/index.html]
+> 👉 **Demo interactiva:** [https://briansuhit.github.io/portfolio/]
 
 ### Vista Previa
 
